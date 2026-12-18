@@ -10,7 +10,7 @@ DEFAULT_EMBEDDING_MODELS = {
 }
 
 DEFAULT_GENERATION_MODELS = {
-    "gemini": "gemini-2.5-flash",
+    "gemini": "models/gemini-3.5-flash-lite",
     "nvidia": "nvidia/nemotron-3-nano-30b-a3b",
 }
 

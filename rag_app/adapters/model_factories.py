@@ -22,8 +22,8 @@ EMBEDDING_MODEL_OPTIONS = [
 ]
 
 GENERATION_MODEL_OPTIONS = [
-    ModelOption("gemini", "gemini-2.5-flash", "Gemini 2.5 Flash"),
-    ModelOption("gemini", "models/gemini-1.5-pro", "Gemini 1.5 Pro"),
+    ModelOption("gemini", "models/gemini-3.5-flash-lite", "Gemini 3.5 Flash Lite"),
+    ModelOption("gemini", "models/gemini-3.5-flash", "Gemini 3.5 Flash"),
     ModelOption("nvidia", "nvidia/nemotron-3-nano-30b-a3b", "NVIDIA Nemotron 3 Nano 30B A3B"),
 ]
 

@@ -50,7 +50,7 @@ class ChatRequest(BaseModel):
                     "embedding_provider": "gemini",
                     "embedding_model": "models/gemini-embedding-001",
                     "generation_provider": "gemini",
-                    "generation_model": "gemini-2.5-flash"
+                    "generation_model": "models/gemini-3.5-flash-lite"
                 }
             }
         }
